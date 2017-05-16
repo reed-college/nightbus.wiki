@@ -1,0 +1,1 @@
+Throw yer ideas about what's in the app! (if you want to claim a specific part pls feel free to do so)
