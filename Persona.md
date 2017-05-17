@@ -1,4 +1,6 @@
-**1. Students**:
+Types of potential users:
+
+**1. Riders**:
 
 Aaron: He’s a junior English major from Southern Maryland. He has an iPhone and MacBook, and is okay with picking up new apps, but tends to stick with what he knows. He also has a job as a reference desk assistant in the library where he works shifts that often end at 11 pm. He doesn’t live very far away, but it is up that big hill in between 28th and ceaser chavez and hates walking it late at night. He has used the nightbus for a long time, but is surprised and confused to learn that the Facebook page for the nightbus is now becoming an app. This confusion causes him to miss the first nightbus that leaves right after his shift. He sits in the lib lob and parses through the app and figures out the app by the time the next nightbus comes. He makes it on and gets home safe and sound. He crawls into bed and watches Chopped.
 
@@ -9,5 +11,14 @@ Lil Jon: lil jon is a 21 year old reed junior. He stays late at reed almost ever
 Kaleen: a Math senior. She lives off-campus in a house on Belmont. She is a low SES student. She usually takes the bus to school but she needs to stay in the library until really late at night doing her thesis. Sure she could take the bus back home, but she's not in favor of climbing the hill after a long day typing a 5000-long Word essay. She's hoping to leverage the night bus to go home instead, but she has heard about a history of unreliable Reed Night Bus services. 
 
 Syria: a Reed freshman. She lives on campus. Also a low Ses student. Surely she doesn't need to go off campus on a regular basis and could care less about the night bus, but she feels its nice to have a cheaper alternative to Uber when she wants to go to the airport to catch a flight back home in California once in a while. She usually books flights at irregular hours (noon, midnight) for cheaper prices. She has heard of the Reed Rideshare and wants to look for riders who can take her to the airport, and also other people who are interested in carpooling. She'd love the option to negotiate prices, and a painless way to do that! (Hint: she hates social media, is a shy person and doesn't have a Fb account)
+
+2. Drivers:
+
+Ray is a certified van/night bus driver. He is also a Sociology junior at Reed. He's been at the job for a year and a half. He enjoys talking to students on the bus, but sometimes it breaks his heart to have to wait for hours late at night and no one shows up :-< Another prob is sometimes sth comes up and he wants to switch shift with someone but no one is available, so the night bus gets cancelled, which also makes him sad T^T. He never uses the app before and doesn't know what good it is for, but he's super open about giving it a shot.
+
+Kim is an art major at Reed. She owns a car and often gives people of the Reed community rides when she has the time (from the Reed Rideshare fb group). She isn't really into talking with people but she feels it's nice to be able to earn extra $$. She doesn't use Uber or any kind of pro ridesharing services because of school schedule, and because she doesn't have much interest in tech apps. Up to the present she has been scheduling rides using Google Survey Form and she's happy enough with it. She's very skeptical about the app but if it's useful, and aesthetically pleasant, she might want to take a look :)
+
+3. Admins: 
+
 
 Julia: is a 35 year old Reed staff member that coordinates a lot of college sponsored trips off campus. Julia is so busy and hates going back and forth with the sports center about having the right number of vans to accommodate everyone. In the heyday of the dot com bubble Julia was all about tech and emails and stuff. But alas the technology has moved faster than Julia has had the time to learn and Julia nowadays just wants simple apps and websites to navigate.
