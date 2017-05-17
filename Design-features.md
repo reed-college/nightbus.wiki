@@ -1,5 +1,4 @@
-Throw yer ideas about potential app features! 
-
+Throw yer ideas about what's in the app! 
 App components -- 
 
 **Goal 1:** The app will give reliable information on when the Night Bus will arrive. Potential riders can ask to be notified via e-mail or text when the bus will arrive. 
@@ -9,3 +8,11 @@ _Basic version:_ Potential riders can sign up to be alerted via text or e-mail w
 _Medium version:_ The app will track the movement of the night bus in real time, and allow users to see where the night bus is in the world at any given moment. 
 
 _Hard version:_ Allow riders to sign up for the next bus by entering the address of their destination. Will then compile the destination addresses of everyone signed up for that trip, and give the driver a suggested route. Will then be able to give individual riders estimates of when they will be dropped off. 
+
+**Goal 2:** The app will allow Reedies to coordinate non-night bus ride shares to get off campus. 
+
+_Basic version:_ Reedies can post in a forum when/where they need rides, and other Reedies can respond and take them up on it. 
+
+Medium version: Reedies can fill out an html form with details about their trip, and drivers can register their availability with the app. The app will then try and suggest matches between Reedies and drivers. 
+
+Hard version: straight up Uber type interface // operation ?? 
