@@ -18,6 +18,6 @@ Ray is a certified van/night bus driver. He is also a Sociology junior at Reed. 
 
 Kim is an art major at Reed. She owns a car and often gives people of the Reed community rides when she has the time (from the Reed Rideshare fb group). She isn't really into talking with people but she feels it's nice to be able to earn extra $$. She doesn't use Uber or any kind of pro ridesharing services because of school schedule, and because she doesn't have much interest in tech apps. Up to now she's been scheduling rides using Google Survey Form and she's happy enough with it. She's very skeptical about the app but if it's useful, easy-to-use and aesthetically pleasant, she might want to take a look :)
 
-**3. Admins: **
+**3. Admins:**
 
 Julia: is a 35 year old Reed staff member that coordinates a lot of college sponsored trips off campus. Julia is so busy and hates going back and forth with the sports center about having the right number of vans to accommodate everyone. In the heyday of the dot com bubble Julia was all about tech and emails and stuff. But alas the technology has moved faster than Julia has had the time to learn and Julia nowadays just wants simple apps and websites to navigate.
