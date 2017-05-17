@@ -13,6 +13,6 @@ _Hard version:_ Allow riders to sign up for the next bus by entering the address
 
 _Basic version:_ Reedies can post in a forum when/where they need rides, and other Reedies can respond and take them up on it. 
 
-Medium version: Reedies can fill out an html form with details about their trip, and drivers can register their availability with the app. The app will then try and suggest matches between Reedies and drivers. 
+_Medium version:_ Reedies can fill out an html form with details about their trip, and drivers can register their availability with the app. The app will then try and suggest matches between Reedies and drivers. 
 
-Hard version: straight up Uber type interface // operation ?? 
+_Hard version:_ straight up Uber type interface // operation ?? 
