@@ -1,5 +1,4 @@
-Throw yer ideas about what's in the app! (if you want to claim a specific part pls feel free to do so)
-
+Throw yer ideas about what's in the app! 
 App components -- 
 
 **Goal 1:** The app will give reliable information on when the Night Bus will arrive. Potential riders can ask to be notified via e-mail or text when the bus will arrive. 
