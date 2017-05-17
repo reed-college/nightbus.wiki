@@ -1,4 +1,4 @@
-Types of potential users:
+# User Types
 
 **1. Riders**:
 
@@ -6,19 +6,18 @@ Aaron: He’s a junior English major from Southern Maryland. He has an iPhone an
 
 Kaiyan: She is a sophomore History major who recently moved off campus, but in an attempt to get the cheapest housing possible, moved to a place on Hawthorne near Fred Meyers. It’s a great house, but it’s really far away and it takes a 25 minute bus ride to get to campus. A friend tells her about a Reed app that will let her carpool with other people from school. She opens it up and it’s pretty easy to use and figures out how to sign up for a ride. However, Kaiyan quickly realizes that it’s slightly more expensive than riding the bus, so she decides against using it. That is until…. One day it is raining fucking cats and dogs and the buses are running late and she forgot to bring her book to class and she missed hot turkey sandwich day at commons by literally 3 minutes and it’s just been an awful day so she says fuck it, and uses the ride sharing app to get home. She gets home in 15 minutes and makes a steaming hot bowl of ramen with a hard boiled egg and green onions on top. She is content.
 
-Lil Jon: lil jon is a 21 year old reed junior. He stays late at reed almost every weekday working in the library, and usually bikes home. When it rains, however, he takes the night bus. He hates waiting in vollum lounge for the night bus to show up. lil jon has a janky non-smart phone, and works mainly with pen and paper -- he is not always at a computer. He would look at the web page once within about an hour of trying to leave campus and would hope that that would be sufficent to let him schedule his evening. 
+Lil Jon: lil jon is a 21 year old reed junior. He stays late at reed almost every weekday working in the library, and usually bikes home. When it rains, however, he takes the night bus. He hates waiting in vollum lounge for the night bus to show up. lil jon has a janky non-smart phone, and works mainly with pen and paper -- he is not always at a computer. He would look at the web page once within about an hour of trying to leave campus and would hope that that would be sufficient to let him schedule his evening. 
 
 Kaleen: a Math senior. She lives off-campus in a house on Belmont. She is a low SES student. She usually takes the bus to school but she needs to stay in the library until really late at night doing her thesis. Sure she could take the bus back home, but she's not in favor of climbing the hill after a long day typing a 5000-long Word essay. She's hoping to leverage the night bus to go home instead, but she has heard about a history of unreliable Reed Night Bus services. 
 
 Syria: a Reed freshman. She lives on campus. Also a low Ses student. Surely she doesn't need to go off campus on a regular basis and could care less about the night bus, but she feels its nice to have a cheaper alternative to Uber when she wants to go to the airport to catch a flight back home in California once in a while. She usually books flights at irregular hours (noon, midnight) for cheaper prices. She has heard of the Reed Rideshare and wants to look for riders who can take her to the airport, and also other people who are interested in carpooling. She'd love the option to negotiate prices, and a painless way to do that! (Hint: she hates social media, is a shy person and doesn't have a Fb account)
 
-2. Drivers:
+**2. Drivers:**
 
 Ray is a certified van/night bus driver. He is also a Sociology junior at Reed. He's been at the job for a year and a half. He enjoys talking to students on the bus, but sometimes it breaks his heart to have to wait for hours late at night and no one shows up :-< Another prob is sometimes sth comes up and he wants to switch shift with someone but no one is available, so the night bus gets cancelled, which also makes him sad T^T. He never uses the app before and doesn't know what good it is for, but he's super open about giving it a shot.
 
-Kim is an art major at Reed. She owns a car and often gives people of the Reed community rides when she has the time (from the Reed Rideshare fb group). She isn't really into talking with people but she feels it's nice to be able to earn extra $$. She doesn't use Uber or any kind of pro ridesharing services because of school schedule, and because she doesn't have much interest in tech apps. Up to the present she has been scheduling rides using Google Survey Form and she's happy enough with it. She's very skeptical about the app but if it's useful, and aesthetically pleasant, she might want to take a look :)
+Kim is an art major at Reed. She owns a car and often gives people of the Reed community rides when she has the time (from the Reed Rideshare fb group). She isn't really into talking with people but she feels it's nice to be able to earn extra $$. She doesn't use Uber or any kind of pro ridesharing services because of school schedule, and because she doesn't have much interest in tech apps. Up to now she's been scheduling rides using Google Survey Form and she's happy enough with it. She's very skeptical about the app but if it's useful, easy-to-use and aesthetically pleasant, she might want to take a look :)
 
-3. Admins: 
-
+**3. Admins: **
 
 Julia: is a 35 year old Reed staff member that coordinates a lot of college sponsored trips off campus. Julia is so busy and hates going back and forth with the sports center about having the right number of vans to accommodate everyone. In the heyday of the dot com bubble Julia was all about tech and emails and stuff. But alas the technology has moved faster than Julia has had the time to learn and Julia nowadays just wants simple apps and websites to navigate.
