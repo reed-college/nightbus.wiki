@@ -1,9 +1,12 @@
+Throw yer ideas about what's in the app! 
+
 # list of possible functions 
 
 Riders:
 - alert people when nightbus is coming 
 - Exceptional cases (delays, cancels, etc)
 - Some way of riders to send info to the app (destination, reservation, etc). 
+- send quick messages to the driver (let them know you are running 5 minutes late) 
 
 Drivers:
 - let Drivers know when they are working (scheduling)
@@ -12,7 +15,11 @@ Drivers:
 Administrators:
 - Keep track of vans and drivers that are available (maybe need a database?) 
 
-Throw yer ideas about what's in the app! 
+# Technical specs and questions  
+
+Mobile App / Web App / Responsive ??
+
+How can we let riders and drivers communicate?
 
 # App components 
 
