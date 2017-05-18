@@ -20,11 +20,13 @@ Administrators:
 
 # Technical specs and questions  
 
-Riders and Drivers (while driving): Mobile first 
+Riders and Drivers (while driving): Mobile first -- bootstrap?
 
 Administrators and Drivers (while scheduling): Web first
 
 How can we let riders and drivers communicate?
+
+Flask App
 
 # App components 
 
