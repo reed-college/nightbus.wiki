@@ -3,7 +3,7 @@ Throw yer ideas about what's in the app!
 # list of possible functions 
 
 Riders:
-- alert people when nightbus is coming 
+- alert people when nightbus is coming (live updated schedule or notifications)
 - Exceptional cases (delays, cancels, etc)
 - Some way of riders to send info to the app (destination, reservation, etc). 
 - send quick messages to the driver (let them know you are running 5 minutes late) 
