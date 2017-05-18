@@ -32,7 +32,7 @@ What does the home page look like? Login with reed credentials?
 
 # Minimum Viable Product 
 
-- Allowing Riders to see some status about the bus (is it coming? how long?). Would be sweet to track the drivers in real time and give accurate estimates. 
+- Allowing Riders to see some status about the bus (is it coming? how long?). Would be sweet to track the drivers in real time to give more accurate estimates. 
 
 
 # App components 
