@@ -28,7 +28,7 @@ How can we let riders and drivers communicate?
 
 Flask App
 
-What does the home page look like?
+What does the home page look like? Login with reed credentials? 
 
 # Minimum Viable Product 
 
