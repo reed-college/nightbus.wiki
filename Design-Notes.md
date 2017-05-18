@@ -28,11 +28,12 @@ How can we let riders and drivers communicate?
 
 Flask App
 
-What does the home page look like (bus logo with some kind of status? bus schedule for the night?) Login with reed credentials? 
+What does the home page look like? Login with reed credentials? 
 
 # Minimum Viable Product 
 
-???
+- Allowing Riders to see some status about the bus (is it coming? how long?). Would be sweet to track the drivers in real time and give accurate estimates. 
+
 
 # App components 
 
