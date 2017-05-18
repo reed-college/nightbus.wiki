@@ -7,6 +7,7 @@ Riders:
 - Exceptional cases (delays, cancels, etc)
 - Some way of riders to send info to the app (destination, reservation, etc). 
 - send quick messages to the driver (let them know you are running 5 minutes late) 
+- Create a profile that stores Rider habits if they frequently ride the bus. 
 
 Drivers:
 - let Drivers know when they are working (scheduling)
@@ -18,7 +19,9 @@ Administrators:
 
 # Technical specs and questions  
 
-Mobile App / Web App / Responsive ??
+Riders and Drivers (while driving): Mobile first 
+
+Administrators and Drivers (while scheduling): Web first
 
 How can we let riders and drivers communicate?
 
