@@ -28,6 +28,12 @@ How can we let riders and drivers communicate?
 
 Flask App
 
+What does the home page look like?
+
+# Minimum Viable Product 
+
+???
+
 # App components 
 
 **Goal 1:** The app will give reliable information on when the Night Bus will arrive. Potential riders can ask to be notified via e-mail or text when the bus will arrive. 
