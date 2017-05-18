@@ -1,3 +1,17 @@
+# list of possible functions 
+
+Riders:
+- alert people when nightbus is coming 
+- Exceptional cases (delays, cancels, etc)
+- Some way of riders to send info to the app (destination, reservation, etc). 
+
+Drivers:
+- let Drivers know when they are working (scheduling)
+- Map for drivers (order riders by destination and suggest a route) 
+
+Administrators:
+- Keep track of vans and drivers that are available (maybe need a database?) 
+
 Throw yer ideas about what's in the app! 
 
 # App components 
