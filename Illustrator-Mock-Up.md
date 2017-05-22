@@ -16,22 +16,6 @@ Header: 100% width (700px) x 20% height (240px)
 
 Logo / name of page: inside header, 80% width (560px) x 100% height (240px)
 
-# Rider Page
-
-## Desktop 
-
-Header: 100% width (1100px) x 15% height (135px)
-
-Logo / name of page: inside header, 40% width (440px) x 100% height (135px)
-
-Schedule: 40% width (440px) x 70% height (630px)
-
-Bus status: 40% width (440px) x 70% height (630px)
-
-Buffer: 6.667% width (73.337px) x 70% height (630px) on edges and in between schedule and status 
-
-Footer: 100% width (1100px) x 15% height (135px) 
-
 # Home Page
 
 ## Desktop 
@@ -48,5 +32,83 @@ Login options container: 100% width (1100px) x 26% height (235px)
 
 * Login option buttons: 25% width (275px) x 12.7% height (115px) (ea)
 
- 
+# Rider Page
+
+## Desktop 
+
+Header: 100% width (1100px) x 15% height (135px)
+
+Logo / name of page: inside header, 40% width (440px) x 100% height (135px)
+
+Schedule: 40% width (440px) x 70% height (630px)
+
+Bus status: 40% width (440px) x 70% height (630px)
+
+Buffer: 6.667% width (73.337px) x 70% height (630px) on edges and in between schedule and status 
+
+Footer: 100% width (1100px) x 15% height (135px) 
+
+# Driver page 
+
+## Desktop 
+
+Base Dimension: 1100px x 900px
+
+Header: 100% width (1100px) x 15% height (135px)
+
+Logo / name of page: inside header, 40% width (440px) x 100% height (135px)
+
+Instructions: 40% width (440px) x 70% height (630px)
+
+Buffer: 6.667% width (73.337px) x 70% height (630px) on edges and in between schedule and status 
+
+Button Block: 40% width (440px) x 70% height (630px) 
+
+Buttons: percentages take the dimensions of the button block (440px x 630px) as 100%; 100% width (440px) x 25% height (157.5px) 
+
+Button Buffers: percentages take the dimensions of the button block (440px x 630px) as 100%; 100% width (440px) x 12.5% height (78.75px)
+
+Footer: 100% width (1100px) x 15% height (135px) 
+
+
+# Admin Page
+
+## Desktop 
+
+Base Dimension: 1100px x 900px
+
+Header: 100% width (1100px) x 15% height (135px)
+
+Logo / name of page: inside header, 40% width (440px) x 100% height (135px)
+
+Instructions: 40% width (440px) x 70% height (630px)
+
+Buffer: 6.667% width (73.337px) x 70% height (630px) on edges and in between schedule and status 
+
+Button / info block: 40% width (440px) x 70% height (630px) 
+
+Cancel all buses button: percentages take the dimensions of the button block (440px x 630px) as 100%; 100% width (440px) x 40% height (252px) 
+
+Add/Remove Buttons: percentages take the dimensions of the button block (440px x 630px) as 100%; 100% width (440px) x 20% height (126px) 
+
+Button Buffer: percentages take the dimensions of the button block (440px x 630px) as 100%; 100% width (440px) x 10% height (63px) 
+
+# Add/Remove Page 
+
+## Desktop 
+
+Base Dimension: 1100px x 900px
+
+Header: 100% width (1100px) x 15% height (135px)
+
+Logo / name of page: inside header, 40% width (440px) x 100% height (135px)
+
+Add / Remove form: 80% width (880px) x 70% height (630px)
+
+Add / Remove sections: percentages take the dimensions of the add / remove form (880px x 630px) as 100%; 100% width (880px) x 25% height (157.5px)
+
+Submit button: percentages take the dimensions of the add / remove form (880px x 630px) as 100%; 100% width (880px) x 30% height (189px)
+
+Form Buffers: percentages take the dimensions of the add / remove form (880px x 630px) as 100%; 100% width (880px) x 10% height (63px)
+
 
