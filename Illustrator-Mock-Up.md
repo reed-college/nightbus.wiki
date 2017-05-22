@@ -44,5 +44,13 @@ Bus logo frame: 65.6% width (722px) x 35% height (388px)
 
 3 Login option buttons: 25% width (275px) x 10% height (115px)
  
+# Admin Page
 
+## Desktop
+
+Cancel bus (round) button: 26.8% width (295px) x 26.8% height(295px)
+
+Add/remove Driver button: 28.6% width (312px) x 6% height(65px)
+
+Instructions box: 28% width (312px) x 17% height (190px)
 
