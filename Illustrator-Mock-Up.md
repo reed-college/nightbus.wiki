@@ -46,7 +46,7 @@ Bug logo container: 100% width (1100px) x 58% height (530px)
 
 Login options container: 100% width (1100px) x 26% height (235px)
 
-* Login option buttons: 25% width (275px) x 12.7% height (115px) 
+* Login option buttons: 25% width (275px) x 12.7% height (115px) (ea)
 
  
 
