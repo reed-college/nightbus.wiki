@@ -34,12 +34,28 @@ Footer: 100% width (1100px) x 15% height (135px)
 
 # Home Page
 
+## Desktop 
+
 Header: 100% width (1100px) x 15% height (135px)
 
 Logo / name of page: inside header, 40% width (440px) x 100% height (135px)
 
-Bus logo: 65.6% width (722px) x 35% height (388px)
+Bus logo frame: 65.6% width (722px) x 35% height (388px)
 
 3 Login option buttons: 25% width (275px) x 10% height (115px)
  
+
+# Sign-in Page
+
+## Desktop 
+
+Header: 100% width (1100px) x 15% height (135px)
+
+Logo / name of page: inside header, 40% width (440px) x 100% height (135px)
+
+Sign-in form frame: 43.6% width (480px) x  43.6% height(480px)
+
+Sign-in button: 17% width (190px) x 8% height(86px)
+
+
 
