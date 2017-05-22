@@ -40,17 +40,13 @@ Header: 100% width (1100px) x 15% height (135px)
 
 Logo / name of page: inside header, 40% width (440px) x 100% height (135px)
 
-Bus logo frame: 65.6% width (722px) x 35% height (388px)
+Bug logo container: 100% width (1100px) x 58% height (530px)
 
-3 Login option buttons: 25% width (275px) x 10% height (115px)
+* Bus logo frame: 65.6% width (722px) x 43% height (388px)
+
+Login options container: 100% width (1100px) x 26% height (235px)
+
+* Login option buttons: 25% width (275px) x 12.7% height (115px) 
+
  
-# Admin Page
-
-## Desktop
-
-Cancel bus (round) button: 26.8% width (295px) x 26.8% height(295px)
-
-Add/remove Driver button: 28.6% width (312px) x 6% height(65px)
-
-Instructions box: 28% width (312px) x 17% height (190px)
 
