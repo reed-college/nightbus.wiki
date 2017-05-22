@@ -32,6 +32,14 @@ Buffer: 6.667% width (73.337px) x 70% height (630px) on edges and in between sch
 
 Footer: 100% width (1100px) x 15% height (135px) 
 
+# Home Page
 
+Header: 100% width (1100px) x 15% height (135px)
 
+Logo / name of page: inside header, 40% width (440px) x 100% height (135px)
+
+Bus logo: 65.6% width (722px) x 35% height (388px)
+
+3 Login option buttons: 25% width (275px) x 10% height (115px)
+ 
 
