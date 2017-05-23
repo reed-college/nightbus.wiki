@@ -136,4 +136,17 @@ Submit button: percentages take the dimensions of the add / remove form (880px x
 
 Form Buffers: percentages take the dimensions of the add / remove form (880px x 630px) as 100%; 100% width (880px) x 10% height (63px)
 
+## Mobile:
+(rearranging the form elements a bit so it looks nicer on the screen)
 
+Header: 100% width (700px) x (~11%) height (180px)
+
+Logo / name of page: inside header, 80% width (560px) x 100% height (180px)
+
+Name & ID button container:  100% width (700px) x 40.8% height (490px)
+Name & ID buttons/ ea: 82.6% width (578px) x 85.8% height (103px)
+
+Submit button container: 100% width (700px) x 29% height (350px)
+Submit button: same as name & ID buttons
+
+Footer: same as header
