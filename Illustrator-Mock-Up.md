@@ -24,13 +24,13 @@ Header: 100% width (1100px) x 15% height (135px)
 
 Logo / name of page: inside header, 40% width (440px) x 100% height (135px)
 
-Bug logo container: 100% width (1100px) x 58% height (530px)
+Bus logo container: 100% width (1100px) x 58% height (530px)
 
 * Bus logo frame: 65.6% width (722px) x 43% height (388px)
 
-Login options container: 100% width (1100px) x 26% height (235px)
+Login container: 100% width (1100px) x 26% height (235px) (
 
-* Login option buttons: 25% width (275px) x 12.7% height (115px) (ea)
+* Login buttons: 25% width (275px) x 12.7% height (115px) (ea) 
 
 # Rider Page
 
