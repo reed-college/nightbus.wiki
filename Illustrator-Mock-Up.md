@@ -14,7 +14,7 @@ resolution: 700 x 1200
 
 Header: 100% width (700px) x 15% height (180px)
 
-Logo / name of page: inside header, 80% width (560px) x 100% height (240px)
+Logo / name of page: inside header, 80% width (560px) x 100% height (180px)
 
 # Home Page
 
