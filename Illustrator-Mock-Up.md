@@ -43,9 +43,7 @@ Logo / name of page: inside header, 40% width (440px) x 100% height (135px)
 
 Schedule: 40% width (440px) x 70% height (630px)
 
-Bus status: 40% width (440px) x 70% height (630px)
-
-Buffer: 6.667% width (73.337px) x 70% height (630px) on edges and in between schedule and status  
+Bus status: 40% width (440px) x 70% height (630px) 
 
 ## Mobile
 
@@ -71,13 +69,9 @@ Logo / name of page: inside header, 40% width (440px) x 100% height (135px)
 
 Instructions: 40% width (440px) x 70% height (630px)
 
-Buffer: 6.667% width (73.337px) x 70% height (630px) on edges and in between schedule and status 
-
 Button Block: 40% width (440px) x 70% height (630px) 
 
 Buttons: percentages take the dimensions of the button block (440px x 630px) as 100%; 100% width (440px) x 25% height (157.5px) 
-
-Button Buffers: percentages take the dimensions of the button block (440px x 630px) as 100%; 100% width (440px) x 12.5% height (78.75px)
 
 ## Mobile 
 
@@ -104,17 +98,25 @@ Header: 100% width (1100px) x 15% height (135px)
 
 Logo / name of page: inside header, 40% width (440px) x 100% height (135px)
 
-Instructions: 40% width (440px) x 70% height (630px)
-
-Buffer: 6.667% width (73.337px) x 70% height (630px) on edges and in between schedule and status 
+Instructions: 40% width (440px) x 70% height (630px) 
 
 Button / info block: 40% width (440px) x 70% height (630px) 
 
-Cancel all buses button: percentages take the dimensions of the button block (440px x 630px) as 100%; 100% width (440px) x 40% height (252px) 
+Buttons: percentages take the dimensions of the button block (440px x 630px) as 100%; 100% width (440px) x 25% height (157.5px) 
 
-Add/Remove Buttons: percentages take the dimensions of the button block (440px x 630px) as 100%; 100% width (440px) x 20% height (126px) 
+## Mobile 
 
-Button Buffer: percentages take the dimensions of the button block (440px x 630px) as 100%; 100% width (440px) x 10% height (63px) 
+Base Dimension: 700 x 1700
+
+Header: 100% width (700px) x (~11%) height (180px)
+
+Logo / name of page: inside header, 80% width (560px) x 100% height (180px)
+
+Button Block: 70% width (490px) x 40% (680px)
+
+Buttons: percentages take the dimensions of the button block (490px x 680px) as 100%; 100% width (490px) x 25% height (170px) 
+
+Instructions: 70% width (490px) x 40% (680px) 
 
 # Add/Remove Page 
 
