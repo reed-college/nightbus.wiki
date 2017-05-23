@@ -12,7 +12,7 @@ Logo / name of page: inside header, 40% width (440px) x 100% height (135px)
 
 resolution: 700 x 1200
 
-Header: 100% width (700px) x 20% height (240px)
+Header: 100% width (700px) x 20% height (140px)
 
 Logo / name of page: inside header, 80% width (560px) x 100% height (240px)
 
