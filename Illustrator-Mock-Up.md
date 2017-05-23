@@ -53,9 +53,9 @@ Header: 100% width (700px) x (~11%) height (180px)
 
 Logo / name of page: inside header, 80% width (560px) x 100% height (180px)
 
-Schedule: 70% width (490px) x 40% (680px) 
+Schedule: 70% width (490px) x 40% height (680px) 
 
-Bus Status: 70% width (490px) x 40% (680px) 
+Bus Status: 70% width (490px) x 40% height (680px) 
 
 # Driver page 
 
