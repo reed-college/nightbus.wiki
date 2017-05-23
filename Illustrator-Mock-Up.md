@@ -28,9 +28,10 @@ Bus logo container: 100% width (1100px) x 58% height (530px)
 
 * Bus logo frame: 65.6% width (722px) x 43% height (388px)
 
-Login container: 100% width (1100px) x 26% height (235px) (
+Login container: 100% width (1100px) x 26% height (235px) 
 
 * Login buttons: 25% width (275px) x 12.7% height (115px) (ea) 
+* Buffer: 6.7% width (60px) x 26% height (235px) on edges & in between login buttons.
 
 # Rider Page
 
