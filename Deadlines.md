@@ -12,3 +12,11 @@
 
 - Illustrator Mock Up ( due 5/25/17 )
 - All other things ( TBD based on mock up ) 
+
+# Week 2 (5/30/17-6/2/17)
+
+- Make the buttons work
+- Authentication -- user stuff 
+- Facebook API stuff 
+- Animation for home page 
+- responsive button for driver aka 'status updated'
