@@ -21,7 +21,7 @@
 - Animation for home page 
 - responsive button for driver aka 'status updated'
 
-# 6/5/17 - 6/9/17
+# Week 3 (6/5/17 - 6/9/17)
 
 - schedule stuff for admins
 - fix cancel all buses button
