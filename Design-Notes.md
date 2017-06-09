@@ -56,9 +56,3 @@ _Hard version:_ straight up Uber type interface // operation ??
 **Goal 3:** App will allow students to check out Reed vans for school activities
 
 _Basic version:_ Reedies can look at a schedule and see when vans are available to check out, and can send an email to reserve them. 
-
-
-
-
-chickencombosds
-reedcollegesds2017
