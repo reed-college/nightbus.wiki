@@ -29,3 +29,12 @@
 - bussie changes? 
 - clean up the code and add comments !! 
 - TALK TO ROSS !! 
+
+# Week 4 (6/12/17 - 6/16/17) 
+
+- Quantify the bugs -- make a big list 
+- React.js front end -- specifically a schedule 
+- Quantify the bugs -- make a big list 
+- Update the Readme with instrucitons 
+- Nightbus not here -- alert admins (email or otherwise)
+- fix links with login 
