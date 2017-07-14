@@ -1,7 +1,7 @@
 Inspired by  
 [Darren Head's Medium post on redesigning Google Drive's _Move to ..._ feature](https://uxdesign.cc/rethinking-google-drives-move-to-feature-ux-challenge-bcc2d738c20e)
 
-### Note: to prevent confusion, _the NightBus_ refers to the app, while _the night bus_ refers to the actual system
+### Note:  to prevent confusion, _the NightBus_ refers to the app, while _the night bus_ refers to the actual system
 
 # Situation
 From the NightBus's statement: 
@@ -9,7 +9,7 @@ From the NightBus's statement:
 
 The NightBus targets 3 types of users: Rider, Driver and Administrator. Right now we have 3 primary pages to cater to the needs of each user type:
 
-## Rider Page (Homepage)
+### Rider Page (Homepage)
 
 1. Bus status
 
@@ -17,13 +17,13 @@ The NightBus targets 3 types of users: Rider, Driver and Administrator. Right no
 
 3. Some interaction with the night bus through sending requests and reports
 
-## Driver Page 
+### Driver Page 
 
 1. Update bus status through clicking buttons
 
 2. View shift schedule
 
-Admin Page
+### Admin Page
 
 1. Cancel the night bus
 
