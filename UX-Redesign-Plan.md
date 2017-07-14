@@ -60,13 +60,16 @@ Rider page (homepage)
 
 ### Driver 
 ![](https://media.giphy.com/media/26gR0VsHFWoDJOTfy/giphy.gif)
+
 Driver main page
 
 ![](https://media.giphy.com/media/xUOrvU8vFdZ4bINPoc/giphy.gif)
+
 Driver second page 
 
 ### Admin 
 ![](https://media.giphy.com/media/xUOrwqG2JItqTww7YY/giphy.gif)
+
 Admin page
 
 # Proposals
