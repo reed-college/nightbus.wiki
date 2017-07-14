@@ -3,7 +3,7 @@ Inspired by
 
 This is a work in progress.
 
-**Note**: to prevent confusion, _the NightBus_ refers to the app, while _the night bus_ refers to the actual system
+**Note**: to avoid confusion, _the NightBus_ refers to the app, while _the night bus_ refers to the actual system
 
 # Situation
 From the NightBus's statement: 
@@ -57,25 +57,31 @@ UX design is all about promoting user interaction with a product and improving t
 
 ![](https://media.giphy.com/media/xUOrw0bhPx2hUXQoGA/giphy.gif)
 
-<p style="color:whitesmoke">Rider page (homepage)</p>
+Rider page view (homepage)
+
+The bus status is displayed on the left, with the weekly schedule on the right. Riders have the option to request the driver to wait for them (for 5 more minutes) in case they are going to be late. Riders can also let the admin know if the night bus does not show up.
 
 ### Driver 
 ![](https://media.giphy.com/media/26gR0VsHFWoDJOTfy/giphy.gif)
 
-Driver main page
+Driver main page view
+
+A series of buttons that let the driver update the bus status (which will then be displayed on the rider page) on the left. Instructions for the driver is presented in the right side box. Drivers can see the shift schedule by clicking on the _View Driver Schedule_ button at the bottom of the box, which will then toggle the view between the instructions and the schedule form.
 
 ![](https://media.giphy.com/media/xUOrvU8vFdZ4bINPoc/giphy.gif)
 
-Driver second page 
+Driver second page view
+
+The NightBus app uses Google Maps API to determine the optimal route for a trip. Drivers can access this feature by clicking on the _Tracking_ tab on the navigation bar, which will redirect them to an address form where they can enter passengers' destinations. After completing and submitting the form, drivers will be redirected to a map that visualizes a suggested route, with more detailed instructions for directions showing on the right. 
 
 ### Admin 
 ![](https://media.giphy.com/media/xUOrwqG2JItqTww7YY/giphy.gif)
 
-Admin page
+Admin page view
+
+If an admin wishes to cancel the night bus, they can do so by hitting the _Cancel NightBus_ button. The _Manage Drivers_ dropdown button gives admins options to schedule, add or remove drivers. 
 
 # Analysis & Hypotheses
-
-We can pretty much 
 
 # Proposals
 
