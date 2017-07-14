@@ -1,7 +1,7 @@
-# Identify problems 
+## Identify problems 
 
-# Solutions
+## Solutions
 
-# UX Process
+## UX Process
 
-![UX Process](https://drive.google.com/open?id=0B0mzRuKin789ODZjSW5vc3FmZGc)
+# ![UX Process](https://drive.google.com/open?id=0B0mzRuKin789ODZjSW5vc3FmZGc)
