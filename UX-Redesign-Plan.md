@@ -58,8 +58,12 @@ UX design is all about promoting user interaction with a product and improving t
 ![](https://media.giphy.com/media/xUOrw0bhPx2hUXQoGA/giphy.gif)
 
 ### Driver 
+![Main page](https://media.giphy.com/media/26gR0VsHFWoDJOTfy/giphy.gif)
+
+![Second page](https://media.giphy.com/media/xUOrvU8vFdZ4bINPoc/giphy.gif)
 
 ### Admin 
+![]()
 
 # Proposals
 
