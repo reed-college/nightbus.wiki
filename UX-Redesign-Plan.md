@@ -23,6 +23,8 @@ The NightBus targets 3 types of users: Rider, Driver and Administrator. Right no
 
 2. View shift schedule
 
+3. Find optimal route through Google Maps API
+
 ### Admin Page
 
 1. Cancel the night bus
@@ -45,10 +47,15 @@ Ding ding! The answer is **UX design**.
 
 # Analysis
 
-UX design is all about promoting user interaction with the app and improving their experience in that process. Let's see how a user would interact with our app.
+UX design is all about promoting user interaction with a product and improving their experience. Let's see how a user would interact with our app.
 
-### Rider page
+## Desktop View
 
+### Rider 
+
+### Driver 
+
+### Admin 
 
 # Proposals
 
@@ -73,5 +80,9 @@ UX Process.  _Credit: Darren Head_
 
 # Prototyping
 
+## Low-fidelity Design
 
+## Mid-fidelity Design
+
+## High-fidelity Design
 
