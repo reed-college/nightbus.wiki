@@ -1,7 +1,7 @@
 Inspired by  
 [Darren Head's Medium post on redesigning Google Drive's _Move to ..._ feature](https://uxdesign.cc/rethinking-google-drives-move-to-feature-ux-challenge-bcc2d738c20e)
 
-### Note:  to prevent confusion, _the NightBus_ refers to the app, while _the night bus_ refers to the actual system
+**Note**: to prevent confusion, _the NightBus_ refers to the app, while _the night bus_ refers to the actual system
 
 # Situation
 From the NightBus's statement: 
