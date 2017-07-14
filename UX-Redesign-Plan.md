@@ -55,7 +55,7 @@ UX design is all about promoting user interaction with a product and improving t
 
 ### Rider 
 
-![](https://media.giphy.com/media/xUOrw0bhPx2hUXQoGA/giphy.gif)
+![](https://media.giphy.com/media/xUOrw0bhPx2hUXQoGA/giphy.gif =1024x768)
 
 ### Driver 
 
