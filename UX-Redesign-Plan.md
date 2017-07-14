@@ -47,7 +47,7 @@ Ding ding! The answer is **UX design**.
 
 > User experience design (UX, UXD, UED or XD) is the process of enhancing user satisfaction with a product by improving the usability, accessibility, and pleasure provided in the interaction with the product. (_Source: Wikipedia_)
 
-# Analysis
+# A look closer
 
 UX design is all about promoting user interaction with a product and improving their experience. Let's take a tour through our website to see how a user would interact with our app.
 
@@ -57,7 +57,7 @@ UX design is all about promoting user interaction with a product and improving t
 
 ![](https://media.giphy.com/media/xUOrw0bhPx2hUXQoGA/giphy.gif)
 
-Rider page (homepage)
+<p style="color:whitesmoke">Rider page (homepage)</p>
 
 ### Driver 
 ![](https://media.giphy.com/media/26gR0VsHFWoDJOTfy/giphy.gif)
@@ -72,6 +72,10 @@ Driver second page
 ![](https://media.giphy.com/media/xUOrwqG2JItqTww7YY/giphy.gif)
 
 Admin page
+
+# Analysis & Hypotheses
+
+We can pretty much 
 
 # Proposals
 
