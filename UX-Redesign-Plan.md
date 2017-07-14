@@ -11,11 +11,11 @@ The NightBus targets 3 types of users: Rider, Driver and Administrator. Right no
 
 ### Rider Page (Homepage)
 
-1. Bus status
+1. View bus status
 
-2. Bus Schedule 
+2. View bus schedule 
 
-3. Some interaction with the night bus through sending requests and reports
+3. Interact with the night bus through sending requests and reports
 
 ### Driver Page 
 
@@ -32,6 +32,23 @@ The NightBus targets 3 types of users: Rider, Driver and Administrator. Right no
 - Update shift schedule
 
 - Add or remove a driver
+
+Based on the number of features we have right now, we can say our app is pretty _complete_! It's working, it lets users know what they want to know, and it has an animated night bus icon on the homepage. What's not to love? 
+
+But that's _only_ from the developer's standpoint. What about our users? Have we thought about how they will interact with the app at all? Will they find the features useful/ easy to use? Will they love the NightBus just as much as we do? What can we do to prevent negative user scenarios?
+
+The answer is **UX design**
+
+## What even?
+
+> User experience design (UX, UXD, UED or XD) is the process of enhancing user satisfaction with a product by improving the usability, accessibility, and pleasure provided in the interaction with the product. (_Source: Wikipedia_)
+
+# Analysis
+
+UX design is all about promoting user interaction with the app and improving their experience in that process. Let's see how a user would interact with our app.
+
+### Rider page
+
 
 # Proposals
 
