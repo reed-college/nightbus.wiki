@@ -54,7 +54,9 @@ UX design is all about promoting user interaction with a product and improving t
 ## Desktop View
 
 ### Rider 
- ![Rider Page] (http://imgur.com/a/KHwQb)
+
+![Rider Page] (http://imgur.com/a/KHwQb)
+
 ### Driver 
 
 ### Admin 
