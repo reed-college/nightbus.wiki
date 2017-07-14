@@ -1,6 +1,8 @@
 Inspired by  
 [Darren Head's Medium post on redesigning Google Drive's _Move to ..._ feature](https://uxdesign.cc/rethinking-google-drives-move-to-feature-ux-challenge-bcc2d738c20e)
 
+This is a work in progress.
+
 **Note**: to prevent confusion, _the NightBus_ refers to the app, while _the night bus_ refers to the actual system
 
 # Situation
@@ -35,7 +37,7 @@ The NightBus targets 3 types of users: Rider, Driver and Administrator. Right no
 
 - Add or remove a driver
 
-Based on the number of features we have right now, we can say our app is pretty _complete_! It's working, it lets users know what they want to know, and it has an animated night bus icon on the homepage. What's not to love? 
+Based on the number of features we have right now, we can say our app is pretty _complete_! It's working, it lets users know what they want to know, and it has an animated night bus icon on the homepage. _What's not to love?_
 
 But that's _only_ from the developer's standpoint. What about our users? Have we thought about how they will interact with the app at all? Will they find the features useful/ easy to use? Will they love the NightBus just as much as we do? What can we do to prevent negative user scenarios?
 
