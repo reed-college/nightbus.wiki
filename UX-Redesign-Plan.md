@@ -11,7 +11,7 @@ From the NightBus's statement:
 
 The NightBus targets 3 types of users: Rider, Driver and Administrator. Right now we have 3 primary pages to cater to the needs of each user type:
 
-### Rider Page (Homepage)
+### Rider Page 
 
 1. View bus status
 
@@ -49,21 +49,25 @@ Ding ding! The answer is **UX design**.
 
 # Analysis
 
-UX design is all about promoting user interaction with a product and improving their experience. Let's see how a user would interact with our app.
+UX design is all about promoting user interaction with a product and improving their experience. Let's take a tour through our website to see how a user would interact with our app.
 
 ## Desktop View
 
 ### Rider 
 
 ![](https://media.giphy.com/media/xUOrw0bhPx2hUXQoGA/giphy.gif)
+Rider page (homepage)
 
 ### Driver 
-![Main page](https://media.giphy.com/media/26gR0VsHFWoDJOTfy/giphy.gif)
+![](https://media.giphy.com/media/26gR0VsHFWoDJOTfy/giphy.gif)
+Driver main page
 
-![Second page](https://media.giphy.com/media/xUOrvU8vFdZ4bINPoc/giphy.gif)
+![](https://media.giphy.com/media/xUOrvU8vFdZ4bINPoc/giphy.gif)
+Driver second page 
 
 ### Admin 
-![]()
+![](https://media.giphy.com/media/xUOrwqG2JItqTww7YY/giphy.gif)
+Admin page
 
 # Proposals
 
