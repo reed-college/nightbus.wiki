@@ -37,7 +37,7 @@ Based on the number of features we have right now, we can say our app is pretty 
 
 But that's _only_ from the developer's standpoint. What about our users? Have we thought about how they will interact with the app at all? Will they find the features useful/ easy to use? Will they love the NightBus just as much as we do? What can we do to prevent negative user scenarios?
 
-The answer is **UX design**
+Ding ding! The answer is **UX design**.
 
 ## What even?
 
