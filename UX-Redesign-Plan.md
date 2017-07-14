@@ -3,7 +3,7 @@ Inspired by
 
 This is a work in progress.
 
-**Note**: to avoid confusion, _the NightBus_ refers to the app, while _the night bus_ refers to the actual system
+**Note**: to avoid confusion, _the NightBus_ refers to the app, while _the night bus_ refers to the actual transportration system
 
 # Situation
 From the NightBus's statement: 
@@ -72,7 +72,7 @@ A series of buttons that let the driver update the bus status (which will then b
 
 Driver second page view
 
-The NightBus app uses Google Maps API to determine the optimal route for a trip. Drivers can access this feature by clicking on the _Tracking_ tab on the navigation bar, which will redirect them to an address form where they can enter passengers' destinations. After completing and submitting the form, drivers will be redirected to a map that visualizes a suggested route, with more detailed instructions for directions showing on the right. 
+The NightBus app uses Google Maps API to determine the optimal route for a trip. Drivers can access this feature by clicking on the _Tracking_ tab on the navigation bar, which will redirect them to an address form where they can enter passengers' destinations. After completing and submitting the form, drivers will be redirected to a map that visualizes the suggested route, with more detailed instructions for directions showing on the right. 
 
 ### Admin 
 ![](https://media.giphy.com/media/xUOrwqG2JItqTww7YY/giphy.gif)
