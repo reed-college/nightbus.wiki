@@ -9,9 +9,9 @@ This is a work in progress.
 
 - [A look closer](#a-look-closer)
 
-- [Analysis & Hypotheses](#analysis-\&amp;-hypotheses)
+- [Analysis & Hypotheses](#analysis--hypotheses)
 
-- [Research & Inspiration](#research-&amp;-inspiration)
+- [Research & Inspiration](#research--inspiration)
 
 - [Conclusions](#conclusions)
 
