@@ -76,14 +76,30 @@ If an admin wishes to cancel the night bus, they can do so by hitting the _Cance
 # Analysis & Hypotheses
 
 ## Overview 
-- The design layout of the NightBus is simple: it's a two-column layout that displays primary content (left) side by side with secondary content (right). When there is less content (e.g. a form, etc), the content takes the center of the page. Pages are single-layer.
 
-- Navigation: Pages are linked and can only accessed through tabs on the navigation bar. 
+- **Layout**: the design layout of the NightBus is simple - it's a two-column layout that displays primary and secondary contents side by side. When there are fewer contents (e.g. forms, etc.), contents take the center of the page. Pages are single-layer.
 
-- Elements: Buttons and forms are the main ways for user interaction.
+- **Navigation**: Pages are linked and can only accessed through tabs on the navigation bar. 
 
-## Problems
+- **Elements**: Buttons and forms are the main ways for user interaction.
 
+## Scores:
+
+- Simple layout allows for easy access to information. Effective use of screen space and organization of info in terms of relevance (scanning contents from left to right in two-column layout view).
+
+- 
+
+## Misses
+
+- Use of color: Good contrast, lacks consistency. 
+
+- Element: inconsistent sizes  (forms and buttons can take on different sizes on different pages). Elements are sometimes out of reach.
+
+- Animation: Given that animation is used to visualize actions, showing an animated bus icon in all situations (here, left, coming, canceled) could be confusing to users. 
+
+- Bus statuses are not all visible on Rider page. This can be confusing to first time users who don't expect to check back or refresh the page to fetch the latest update.
+
+- Bus statuses are dynamically, but silently updated. Drivers and admins will have to navigate to the Rider page to see if the status has been updated when they click a button. 
 
 # Proposals
 
