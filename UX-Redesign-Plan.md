@@ -9,7 +9,7 @@ This is a work in progress.
 
 - [A look closer](#a-look-closer)
 
-- [Analysis & Hypothesis](#analysis-&-hypothesis)
+- [Analysis & Hypotheses](#analysis-&-hypotheses)
 
 - [Proposals](#proposals)
 
@@ -21,7 +21,7 @@ This is a work in progress.
 
 - [Low-fi design](#low-fidelity-design)
 
-- [High-fi design](#high\-fidelity-design)
+- [High-fi design](#high-fidelity-design)
 
 - [Prototyping](#prototyping)
 
