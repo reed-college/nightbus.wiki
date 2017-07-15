@@ -3,7 +3,13 @@ Inspired by
 
 This is a work in progress.
 
-**Note**: to avoid confusion, _the NightBus_ refers to the app, while _the night bus_ refers to the actual transportration system
+**Note**: to avoid confusion, _the NightBus_ refers to the app, while _the night bus_ refers to the actual transportation system.
+
+- [Situation](# Situation)
+
+- [A look closer
+
+- Analysis & Hypothesis
 
 # Situation
 From the NightBus's statement: 
@@ -83,7 +89,7 @@ If an admin wishes to cancel the night bus, they can do so by hitting the _Cance
 
 - **Elements**: Buttons and forms are the main ways for user interaction.
 
-## Scores:
+## Scores
 
 - Simple layout allows for easy access to information. Effective use of screen space and organization of contents in terms of relevance (scanning contents from left to right in two-column layout view).
 
@@ -91,17 +97,19 @@ If an admin wishes to cancel the night bus, they can do so by hitting the _Cance
 
 ## Misses
 
-- Use of color: Good contrast, lacks consistency. 
-
 - Elements: inconsistent sizes (forms and buttons can take on different sizes on different pages). Elements are sometimes hard to reach (like _go back_ buttons at the end of forms).
 
 - Animation: Given that animation is used to visualize actions, showing an animated bus icon in all situations (here, left, coming, cancelled) could be confusing to users. 
 
 - Bus statuses are not all obvious on Rider page. This can cause confusion for first time users who don't expect to check back or refresh the page to fetch the latest update.
 
-- Bus statuses are dynamically, but silently, updated. Drivers and admins don't know for sure how bus statuses are updated unless they go directly to the homepage.
+- Bus statuses are dynamically, but perhaps silently, updated. Drivers and admins don't know how exactly bus statuses are updated unless they go directly to the homepage.
+
+- **Biggest miss**: We are still in the dark as for how our users will actually interact with our app!
 
 # Proposals
+
+### Go out there and so some user research! Jump to [User Research](#User surveys)
 
 > End user goal
 
