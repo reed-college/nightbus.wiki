@@ -63,11 +63,11 @@ But that's _only_ from the developer's standpoint. What about our users? Have we
 
 Ding ding! The answer is **UX design**.
 
-## What even?
+**What even?**
 
 > User experience design (UX, UXD, UED or XD) is the process of enhancing user satisfaction with a product by improving the usability, accessibility, and pleasure provided in the interaction with the product. (_Source: Wikipedia_)
 
-## Introducing UX Workflow
+**Introducing UX Workflow**
 
 ![UX Process](https://user-images.githubusercontent.com/25276722/28228563-e74ff49e-6893-11e7-86c7-01ac34e77bbb.png)
 UX Process.  _Credit: Darren Head_
