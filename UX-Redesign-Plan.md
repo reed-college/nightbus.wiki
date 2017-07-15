@@ -83,7 +83,7 @@ UX design is all about promoting user interaction with a product and improving t
 
 ![](https://media.giphy.com/media/xUOrw0bhPx2hUXQoGA/giphy.gif)
 
-The bus status is displayed on the left, with the weekly schedule on the right. Riders have the option to request the driver to wait for them (for 5 more minutes) in case they are going to be late. Riders can also let the admin know if the night bus does not show up.
+The bus status is displayed on the left, with the weekly schedule on the right. Riders have the option to request the driver to wait for them if they are going to be late. Riders can also let the admin know if the night bus does not show up.
 
 ### Driver Page
 ![](https://media.giphy.com/media/26gR0VsHFWoDJOTfy/giphy.gif)
@@ -125,7 +125,7 @@ If an admin wishes to cancel the night bus, they can do so by hitting the _Cance
 
 - Bus statuses are dynamically, but perhaps silently, updated. Drivers and admins don't know how exactly bus statuses are updated unless they go directly to the homepage.
 
-- **Biggest miss**: We are still in the dark about how our users will actually interact with our app!
+- **Biggest miss**: We are still in the dark about how our users actually interact with our app!
 
 # Research & Inspiration
 
