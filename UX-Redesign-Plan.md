@@ -9,21 +9,21 @@ This is a work in progress.
 
 - [A look closer](#a-look-closer)
 
-- Analysis & Hypothesis(#analysis-\&-hypothesis)
+- [Analysis & Hypothesis](#analysis-&-hypothesis)
 
-- Proposals(#proposals)
+- [Proposals](#proposals)
 
-- Research & Inspiration(#research-\&-inspiration)
+- [Research & Inspiration](#research-&-inspiration)
 
-- Conclusions(#conclusions)
+- [Conclusions](#conclusions)
 
-- User Research(#user-research)
+- [User Research](#user-research)
 
-- Low-fi design(#low-fidelity-design)
+- [Low-fi design](#low-fidelity-design)
 
-- High-fi design(#high-fidelity-design)
+- [High-fi design](#high\-fidelity-design)
 
-- Prototyping(#prototyping)
+- [Prototyping](#prototyping)
 
 # Situation
 From the NightBus's statement: 
