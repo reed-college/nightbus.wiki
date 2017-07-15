@@ -53,13 +53,13 @@ UX design is all about promoting user interaction with a product and improving t
 
 ## Desktop View
 
-### Rider 
+### Rider Page
 
 ![](https://media.giphy.com/media/xUOrw0bhPx2hUXQoGA/giphy.gif)
 
 The bus status is displayed on the left, with the weekly schedule on the right. Riders have the option to request the driver to wait for them (for 5 more minutes) in case they are going to be late. Riders can also let the admin know if the night bus does not show up.
 
-### Driver 
+### Driver Page
 ![](https://media.giphy.com/media/26gR0VsHFWoDJOTfy/giphy.gif)
 
 A series of buttons that let the driver update the bus status (which will then be displayed on the rider page) on the left. Instructions for the driver is presented in the right side box. Drivers can see the shift schedule by clicking on the _View Driver Schedule_ button at the bottom of the box, which will then toggle the view between the instructions and the schedule form.
@@ -68,7 +68,7 @@ A series of buttons that let the driver update the bus status (which will then b
 
 The NightBus app uses Google Maps API to determine the optimal route for a trip. Drivers can access this feature by clicking on the _Tracking_ tab on the navigation bar, which will redirect them to an address form where they can enter passengers' destinations. After completing and submitting the form, drivers will be redirected to a map that visualizes the suggested route, with more detailed instructions for directions showing on the right. 
 
-### Admin 
+### Admin Page
 ![](https://media.giphy.com/media/xUOrwqG2JItqTww7YY/giphy.gif)
 
 If an admin wishes to cancel the night bus, they can do so by hitting the _Cancel NightBus_ button. The _Manage Drivers_ dropdown button gives admins options to schedule, add or remove drivers. 
@@ -77,7 +77,7 @@ If an admin wishes to cancel the night bus, they can do so by hitting the _Cance
 
 ## Overview 
 
-- **Layout**: the design layout of the NightBus is simple - it's a two-column layout that displays primary and secondary contents side by side. When there are fewer contents (e.g. forms, etc.), contents take the center of the page. Pages are single-layer.
+- **Layout**: a simple, two-column layout that displays primary and secondary contents side by side. When there are fewer contents (e.g. forms, etc.), contents take the center of the page. Pages are single-layer.
 
 - **Navigation**: Pages are linked and can only accessed through tabs on the navigation bar. 
 
@@ -85,7 +85,7 @@ If an admin wishes to cancel the night bus, they can do so by hitting the _Cance
 
 ## Scores:
 
-- Simple layout allows for easy access to information. Effective use of screen space and organization of info in terms of relevance (scanning contents from left to right in two-column layout view).
+- Simple layout allows for easy access to information. Effective use of screen space and organization of contents in terms of relevance (scanning contents from left to right in two-column layout view).
 
 - 
 
@@ -93,13 +93,13 @@ If an admin wishes to cancel the night bus, they can do so by hitting the _Cance
 
 - Use of color: Good contrast, lacks consistency. 
 
-- Element: inconsistent sizes  (forms and buttons can take on different sizes on different pages). Elements are sometimes out of reach.
+- Elements: inconsistent sizes (forms and buttons can take on different sizes on different pages). Elements are sometimes hard to reach (like _go back_ buttons at the end of forms).
 
-- Animation: Given that animation is used to visualize actions, showing an animated bus icon in all situations (here, left, coming, canceled) could be confusing to users. 
+- Animation: Given that animation is used to visualize actions, showing an animated bus icon in all situations (here, left, coming, cancelled) could be confusing to users. 
 
-- Bus statuses are not all visible on Rider page. This can be confusing to first time users who don't expect to check back or refresh the page to fetch the latest update.
+- Bus statuses are not all obvious on Rider page. This can cause confusion for first time users who don't expect to check back or refresh the page to fetch the latest update.
 
-- Bus statuses are dynamically, but silently updated. Drivers and admins will have to navigate to the Rider page to see if the status has been updated when they click a button. 
+- Bus statuses are dynamically, but silently, updated. Drivers and admins don't know for sure how bus statuses are updated unless they go directly to the homepage.
 
 # Proposals
 
