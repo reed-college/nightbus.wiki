@@ -125,7 +125,7 @@ If an admin wishes to cancel the night bus, they can do so by hitting the _Cance
 
 - Bus statuses are dynamically, but perhaps silently, updated. Drivers and admins don't know how exactly bus statuses are updated unless they go directly to the homepage.
 
-- **Biggest miss**: We are still in the dark as for how our users will actually interact with our app!
+- **Biggest miss**: We are still in the dark about how our users will actually interact with our app!
 
 # Research & Inspiration
 
