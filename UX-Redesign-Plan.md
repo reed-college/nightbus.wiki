@@ -76,7 +76,7 @@ If an admin wishes to cancel the night bus, they can do so by hitting the _Cance
 # Analysis & Hypotheses
 
 ## Overview 
-- The design layout of the NightBus is simple: contents are divided into a two-column view on main pages. When there is less content (e.g. a form, etc), content takes the center of the page. Pages are single-layer.
+- The design layout of the NightBus is simple: it's a two-column layout that displays primary content (left) side by side with secondary content (right). When there is less content (e.g. a form, etc), the content takes the center of the page. Pages are single-layer.
 
 - Navigation: Pages are linked and can only accessed through tabs on the navigation bar. 
 
