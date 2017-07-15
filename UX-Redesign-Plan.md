@@ -7,9 +7,23 @@ This is a work in progress.
 
 - [Situation](#situation)
 
-- [A look closer
+- [A look closer](#a-look-closer)
 
-- Analysis & Hypothesis
+- Analysis & Hypothesis(#analysis-&-hypothesis)
+
+- Proposals(#proposals)
+
+- Research & Inspiration(#research-&-inspiration)
+
+- Conclusions(#conclusions)
+
+- User Research(#user-research)
+
+- Low-fi design(#low\-fidelity-design)
+
+- High-fi design(#high\-fidelity-design)
+
+- Prototyping(#prototyping)
 
 # Situation
 From the NightBus's statement: 
@@ -52,6 +66,12 @@ Ding ding! The answer is **UX design**.
 ## What even?
 
 > User experience design (UX, UXD, UED or XD) is the process of enhancing user satisfaction with a product by improving the usability, accessibility, and pleasure provided in the interaction with the product. (_Source: Wikipedia_)
+
+## Introducing UX Workflow
+
+![UX Process](https://user-images.githubusercontent.com/25276722/28228563-e74ff49e-6893-11e7-86c7-01ac34e77bbb.png)
+UX Process.  _Credit: Darren Head_
+
 
 # A look closer
 
@@ -107,34 +127,29 @@ If an admin wishes to cancel the night bus, they can do so by hitting the _Cance
 
 - **Biggest miss**: We are still in the dark as for how our users will actually interact with our app!
 
-# Proposals
+# Research & Inspiration
 
-### Go out there and so some user research! Jump to [User Research](#user-surveys)
+
+# Conclusions
+
+**Go out there and so some user research!** Jump to [User Research](#user-research)
 
 > End user goal
 
-# UX Workflow
+# User Research
 
-![UX Process](https://user-images.githubusercontent.com/25276722/28228563-e74ff49e-6893-11e7-86c7-01ac34e77bbb.png)
-UX Process.  _Credit: Darren Head_
+## User surveys
 
-# Research & Inspiration
+## User Personas, Stories, Use Cases & Scenarios
 
-# Assumptions & Questions
+# Low-fidelity Design
 
-# User surveys
+## User Flow
 
-# User Personas, Stories, Use Cases & Scenarios
+## Visual Design
 
-# User Flow
-
-# Visual Design
+# High-fidelity Design
 
 # Prototyping
 
-## Low-fidelity Design
-
-## Mid-fidelity Design
-
-## High-fidelity Design
 
