@@ -5,7 +5,7 @@ This is a work in progress.
 
 **Note**: to avoid confusion, _the NightBus_ refers to the app, while _the night bus_ refers to the actual transportation system.
 
-- [Situation](# Situation)
+- [Situation](#situation)
 
 - [A look closer
 
@@ -109,7 +109,7 @@ If an admin wishes to cancel the night bus, they can do so by hitting the _Cance
 
 # Proposals
 
-### Go out there and so some user research! Jump to [User Research](#User surveys)
+### Go out there and so some user research! Jump to [User Research](#user-surveys)
 
 > End user goal
 
