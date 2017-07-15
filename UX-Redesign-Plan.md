@@ -130,7 +130,7 @@ If an admin wishes to cancel the night bus, they can do so by hitting the _Cance
 
 # Conclusions
 
-**Go out there and do some user research!** Jump to [User Research](#user-research)
+**Go out there and do some [user research](#user-research)!** 
 
 > End user goal
 
