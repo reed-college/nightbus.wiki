@@ -118,6 +118,7 @@ If an admin wishes to cancel the night bus, they can do so by hitting the _Cance
 - Information is poorly organized. We are throwing a lot of information to users at once, and information may not be relevant in every case (e.g. a rider who wants to know the bus status is distracted by other elements on the page - not helpful). 
 
 - Content overflow
+
 ![](https://media.giphy.com/media/l0Iy2mqi8piY7hO7u/giphy.gif)
 
 _On rider page, scrolling is required to access alert options._
@@ -130,7 +131,7 @@ _On rider page, scrolling is required to access alert options._
 
 - Lack of interaction between pages (e.g. A driver clicks a button to update the bus status but is not informed of the newly updated status reaches riders)
 
-- Having a static display of instructions is great, but instructions are packed for every user case. Thankfully, we are blessed with only a few things to tell the world, but we can do _so much better_!
+- Having a static display of instructions is great, but instructions are packed for every user case. Thankfully, we are blessed with only a few things to tell the world, but imagine we can do _so much better!_
 
 - **Biggest miss**: We are still in the dark about how our users actually interact with our app!
 
@@ -139,13 +140,13 @@ _On rider page, scrolling is required to access alert options._
 
 # Conclusions
 
-Before we actually get our hands dirty, let's think about our approach for a moment. Right now we have a working web app that looks good on the desktop screen, but if we think about our users, _how often do they use the computer to use our app_? That's right, aside from admins, who sit in front of the desktop all day hitting buttons, our riders and drivers _ seem to be on the go_ most of the time (think about Lyft/Uber users). That means we should spare some thoughts for those users and in which case they use our app. 
+Before we actually get our hands dirty, let's think about our approach for a moment. Right now we have a working web app that looks good on the desktop screen, but if we think about our users, _how often do they use the computer to use our app_? That's right, aside from admins, who sit in front of the desktop all day hitting buttons, our riders and drivers _seem to be on the go_ most of the time (think about Lyft/Uber users). That means we should spare some thoughts for those users and in which case they use our app. 
 
-This makes an excellent case for designing a mobile-version for our app. But it's not just that - the point I'm trying to make is before we start finetuning things on our desktop site, we should dive into making _the_ mobile version first. 
+This makes an excellent case for designing a mobile version for our app. But more importantly, the point I'm trying to make is that: before we start finetuning things on our desktop site, we should dive into making _the_ mobile version first. 
 
 Why?
 
-If the term **mobile-first design** sounds remotely familiar to you, it should be our best friend now. 
+If the term **mobile-first design** even sounds remotely familiar to you, it is our best friend now. 
 
 **Go out there and do some [user research](#user-research)!** 
 
