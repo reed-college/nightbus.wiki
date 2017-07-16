@@ -126,7 +126,7 @@ _On rider page, scrolling is required to access more information_
 
 - **Inconsistency in styling**: elements (e.g. forms, buttons) have inconsistent sizes across pages. Elements are sometimes awkwardly placed (e.g. _go back_ button at the end of driver schedule form is hard to reach). Action elements (e.g. buttons) don't stand out enough.
 
-- **Animation**: Showing an _animated_ bus icon in every scenario (here, left, coming, cancelled) can be confusing to users. Bus icon appears to be floating in mid-air without a contextual background. This, while not a huge deal, is a little awkward. 
+- **Animation**: Showing an _animated_ bus icon in every scenario (here, left, coming, cancelled) can be confusing to users. Bus icon appears to be floating in mid-air without a contextual background. This, while might not be a huge deal, is a little bit awkward. 
 
 - **Information is vaguely presented**: Since bus statuses are not all obvious on the rider page, it can be confusing to first time users who don't expect to check back or refresh the page to fetch the latest update.
 
