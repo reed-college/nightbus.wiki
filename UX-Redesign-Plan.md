@@ -1,5 +1,4 @@
-Inspired by  
-[Darren Head's Medium post on redesigning Google Drive's _Move to ..._ feature](https://uxdesign.cc/rethinking-google-drives-move-to-feature-ux-challenge-bcc2d738c20e)
+Inspired by [Darren Head's Medium post](https://uxdesign.cc/rethinking-google-drives-move-to-feature-ux-challenge-bcc2d738c20e)
 
 This is a work in progress.
 
@@ -70,7 +69,7 @@ _Bingo!_ The answer is **UX design**.
 **Introducing UX Workflow**
 
 ![UX Process](https://user-images.githubusercontent.com/25276722/28228563-e74ff49e-6893-11e7-86c7-01ac34e77bbb.png)
-UX Process.  _Credit: Darren Head_
+UX Process.  _Credit: Darren Head._
 
 
 # A look closer
@@ -129,7 +128,7 @@ _On rider page, scrolling is required to access more information_
 
 - **Animation**: Showing an _animated_ bus icon in every scenario (here, left, coming, cancelled) can be confusing to users. Bus icon appears to be floating in mid-air without a contextual background. This, while not a huge deal, is a little awkward. 
 
-- **Information is vaguely presented**: Since bus statuses are not all obvious on Rider page, it can be confusing to first time users who don't expect to check back or refresh the page to fetch the latest update.
+- **Information is vaguely presented**: Since bus statuses are not all obvious on the rider page, it can be confusing to first time users who don't expect to check back or refresh the page to fetch the latest update.
 
 - **Lack of interaction between pages** (e.g. A driver clicks a button to update the bus status but is not informed of _how exactly_ the newly updated status reaches riders)
 
@@ -145,7 +144,7 @@ This makes an excellent case for designing a mobile version for our app. But mor
 
 _Why?_
 
-If the term **Mobile-first Design** even sounds remotely familiar to you, it should be our best friend now. **Mobile-first Design** means that you think about Web applications as mobile Web apps first and as sites in a desktop browser second. We are, in fact, adopting a desktop-first approach in developing the NightBus app, and we did a _pretty dang good_ job at it. It just happens that some of our users might appreciate a little mobility here (as discussed above), so why not give it to them? If we opt to redesign our website, doesn't it make more sense to make it look good on the phone first, then expand it to the broader screen of the computer, adding features as more space becomes available? **A user-centric approach** is a foolproof design method, plus it makes our job as developers easier.
+If the term **Mobile first Design** even sounds remotely familiar to you, it should be our best friend now. **Mobile first design** means that you think about Web applications as mobile Web apps first and as sites in a desktop browser second. We are, in fact, adopting a desktop-first approach in developing the NightBus app, and we did a _pretty dang good_ job at it. It just happens that some of our users might appreciate a little mobility here (as discussed above), so why not give it to them? If we opt to redesign our website, doesn't it make more sense to make it look good on the phone first, then expand it to the broader screen of the computer, adding features as more space becomes available? A _user-centric_ approach is a foolproof design method, plus it makes our job as developers easier.
 
 _Alrighty!_
 
