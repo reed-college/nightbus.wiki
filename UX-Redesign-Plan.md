@@ -121,7 +121,8 @@ If an admin wishes to cancel the night bus, they can do so by hitting the _Cance
 
 ![](https://media.giphy.com/media/l0Iy2mqi8piY7hO7u/giphy.gif)
 
-_On rider page, scrolling is required to access alert options._
+_On rider page, scrolling is required to access more information_
+
 
 - Elements: inconsistent sizes (forms and buttons can take on different sizes on different pages). Elements are sometimes awkwardly placed (e.g. _go back_ button at the end of driver schedule form is hard to reach). Action elements (e.g. buttons) don't stand out enough.
 
@@ -137,6 +138,7 @@ _On rider page, scrolling is required to access alert options._
 
 # Research & Inspiration
 
+[Womanhood](http://www.womanhood-egyptian-kaleidoscope.com/kaleidoscope): Excellent use of color and animation. Information is presented effectively but not excessively. Smart display of navigation. _Everything about this website is beautiful_. Plus it uses a night themed color palette.
 
 # Conclusions
 
