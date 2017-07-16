@@ -115,24 +115,23 @@ If an admin wishes to cancel the night bus, they can do so by hitting the _Cance
 
 ## Misses
 
-- Information is poorly organized. We are throwing a lot of information to users at once, and information may not be relevant in every case (e.g. a rider who wants to know the bus status is distracted by other elements on the page - not helpful). 
+- **Poor organization of information**: We are throwing a lot of information to users at once, and information may not be relevant in every case (e.g. a rider who wants to know the bus status is distracted by other elements on the page - not helpful). 
 
-- Content overflow
+- **Content overflow**:
 
 ![](https://media.giphy.com/media/l0Iy2mqi8piY7hO7u/giphy.gif)
 
 _On rider page, scrolling is required to access more information_
 
+- **Inconsistency in styling**: elements (e.g. forms, buttons) have inconsistent sizes across pages. Elements are sometimes awkwardly placed (e.g. _go back_ button at the end of driver schedule form is hard to reach). Action elements (e.g. buttons) don't stand out enough.
 
-- Elements: inconsistent sizes (forms and buttons can take on different sizes on different pages). Elements are sometimes awkwardly placed (e.g. _go back_ button at the end of driver schedule form is hard to reach). Action elements (e.g. buttons) don't stand out enough.
+- **Animation**: Showing an _animated_ bus icon in every scenario (here, left, coming, cancelled) can be confusing to users. Bus icon appears to be floating in mid-air without a contextual background. This, while not a huge deal, is a little awkward. 
 
-- Animation: Showing an _animated_ bus icon in every scenario (here, left, coming, cancelled) can be confusing to users. Bus icon appears to be floating in mid-air without a contextual background. This, while not a huge deal, is a little awkward. 
+- **Information is vaguely presented**: Since bus statuses are not all obvious on Rider page, it can be confusing to first time users who don't expect to check back or refresh the page to fetch the latest update.
 
-- Bus statuses are not all obvious on Rider page. This can be confusing to first time users who don't expect to check back or refresh the page to fetch the latest update.
+- **Lack of interaction between pages** (e.g. A driver clicks a button to update the bus status but is not informed of the newly updated status reaches riders)
 
-- Lack of interaction between pages (e.g. A driver clicks a button to update the bus status but is not informed of the newly updated status reaches riders)
-
-- Having a static display of instructions is great, but instructions are packed for every user case. Thankfully, we are blessed with only a few things to tell the world, but imagine we can do _so much better!_
+- **Static or dynamic?** Having a static display of instructions is great, but instructions are packed for every user case. Thankfully, we are blessed with only a few things to tell the world, but imagine we can do _so much better!_
 
 - **Biggest miss**: We are still in the dark about how our users actually interact with our app!
 
