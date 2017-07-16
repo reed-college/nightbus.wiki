@@ -145,11 +145,11 @@ This makes an excellent case for designing a mobile version for our app. But mor
 
 _Why?_
 
-If the term **mobile-first design** even sounds remotely familiar to you, it should be our best friend now. Mobile first design means that you think about Web applications as mobile Web apps first and as sites in a desktop browser second. We are, in fact, adopting a desktop-first approach in developing the NightBus app, and we did a _pretty dang good_ job at it. It just happens that some of our users might appreciate a little mobility here (as discussed above), so why not give it to them? If we opt to redesign our website, doesn't it make more sense to make it look good on the phone first, then expand it to the broader screen of the computer, adding features as more space becomes available? A user-centric approach is a foolproof design method, plus it makes our job as developers easier.
+If the term **Mobile-first Design** even sounds remotely familiar to you, it should be our best friend now. **Mobile-first Design** means that you think about Web applications as mobile Web apps first and as sites in a desktop browser second. We are, in fact, adopting a desktop-first approach in developing the NightBus app, and we did a _pretty dang good_ job at it. It just happens that some of our users might appreciate a little mobility here (as discussed above), so why not give it to them? If we opt to redesign our website, doesn't it make more sense to make it look good on the phone first, then expand it to the broader screen of the computer, adding features as more space becomes available? **A user-centric approach** is a foolproof design method, plus it makes our job as developers easier.
 
 _Alrighty!_
 
-If you are now convinced that we should a) redesign our app, b) redesign our app starting with the mobile screen first, then it's time to get started with some questions about how we should go about this whole business.
+If you are now convinced that we should **a) redesign our app**, **b) redesign our app starting with the mobile version first**, then it's time to get started with some questions about how we should go about this whole business.
 
 > End user goal
 
