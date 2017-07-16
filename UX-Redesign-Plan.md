@@ -59,7 +59,7 @@ Based on the number of features we have right now, we can say our app is pretty 
 
 But that's _only_ from the developer's standpoint. What about our users? Have we thought about how they will interact with the app at all? Will they find the features useful/ easy to use? Will they love the NightBus just as much as we do? What can we do to prevent negative user scenarios?
 
-Ding ding! The answer is **UX design**.
+Bingo! The answer is **UX design**.
 
 **What even?**
 
@@ -109,19 +109,28 @@ If an admin wishes to cancel the night bus, they can do so by hitting the _Cance
 
 ## Scores
 
-- Simple layout allows for easy access to information. Effective use of screen space and organization of contents in terms of relevance (scanning contents from left to right in two-column layout view).
+- Simple layout allows for instant access to information. 
 
 - 
 
 ## Misses
 
-- Elements: inconsistent sizes (forms and buttons can take on different sizes on different pages). Elements are sometimes hard to reach (like _go back_ buttons at the end of forms).
+- Information is poorly organized. We are throwing a lot of information to users at once, and information may not be relevant in every case (e.g. a rider who wants to know the bus status is distracted by other elements on the page - not helpful). 
 
-- Animation: Given that animation is used to visualize actions, showing an animated bus icon in all situations (here, left, coming, cancelled) could be confusing to users. 
+- Content overflow
+![](https://media.giphy.com/media/l0Iy2mqi8piY7hO7u/giphy.gif)
 
-- Bus statuses are not all obvious on Rider page. This can cause confusion for first time users who don't expect to check back or refresh the page to fetch the latest update.
+_On rider page, scrolling is required to access alert options._
 
-- Bus statuses are dynamically, but perhaps silently, updated. Drivers and admins don't know how exactly bus statuses are updated unless they go directly to the homepage.
+- Elements: inconsistent sizes (forms and buttons can take on different sizes on different pages). Elements are sometimes awkwardly placed (e.g. _go back_ button at the end of driver schedule form is hard to reach). Action elements (e.g. buttons) don't stand out enough.
+
+- Animation: Showing an _animated_ bus icon in every scenario (here, left, coming, cancelled) can be confusing to users. Bus icon appears to be floating in mid-air without a contextual background. This, while not a huge deal, is a little awkward. 
+
+- Bus statuses are not all obvious on Rider page. This can be confusing to first time users who don't expect to check back or refresh the page to fetch the latest update.
+
+- Lack of interaction between pages (e.g. A driver clicks a button to update the bus status but is not informed of the newly updated status reaches riders)
+
+- Having a static display of instructions is great, but instructions are packed for every user case. Thankfully, we are blessed with only a few things to tell the world, but we can do _so much better_!
 
 - **Biggest miss**: We are still in the dark about how our users actually interact with our app!
 
@@ -129,6 +138,14 @@ If an admin wishes to cancel the night bus, they can do so by hitting the _Cance
 
 
 # Conclusions
+
+Before we actually get our hands dirty, let's think about our approach for a moment. Right now we have a working web app that looks good on the desktop screen, but if we think about our users, _how often do they use the computer to use our app_? That's right, aside from admins, who sit in front of the desktop all day hitting buttons, our riders and drivers _ seem to be on the go_ most of the time (think about Lyft/Uber users). That means we should spare some thoughts for those users and in which case they use our app. 
+
+This makes an excellent case for designing a mobile-version for our app. But it's not just that - the point I'm trying to make is before we start finetuning things on our desktop site, we should dive into making _the_ mobile version first. 
+
+Why?
+
+If the term **mobile-first design** sounds remotely familiar to you, it should be our best friend now. 
 
 **Go out there and do some [user research](#user-research)!** 
 
