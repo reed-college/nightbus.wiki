@@ -5,11 +5,13 @@ This is a work in progress.
 
 **Note**: to avoid confusion, _the NightBus_ refers to the app, while _the night bus_ refers to the actual transportation system.
 
-- [Situation](#situation)
+- [Making a case](#making-a-case)
 
 - [A look closer](#a-look-closer)
 
 - [Analysis & Hypotheses](#analysis--hypotheses)
+
+- [Assumptions & Questions](#assumptions--questions)
 
 - [Research & Inspiration](#research--inspiration)
 
@@ -23,7 +25,7 @@ This is a work in progress.
 
 - [Prototyping](#prototyping)
 
-# Situation
+# Making a case
 From the NightBus's statement: 
 > The NightBus app aims to improve accessibility to Reed’s student run late night transportation group by the same name. It will allow students to see the general status of the Night Bus to make planning their rides a little easier. It also aims to streamline the organization of the Night Bus group by allowing administrators to assign drivers to shifts and to see who is working on any given night.
 
@@ -135,23 +137,25 @@ _On rider page, scrolling is required to access more information_
 
 - **Biggest miss: We are still in the dark about how our users actually interact with our app!**
 
+## Assumptions & Questions
+
+Before we actually get our hands dirty, let's think about our approach for a moment. Right now we have a working web app that looks good on the desktop screen, but if we think about our users, _how often do they use the computer to use our app_? That's right, aside from admins, who sit in front of the desktop all day hitting buttons, our riders and drivers _seem to be on the go_ most of the time (think about Lyft/Uber users). That means we should spare some thoughts for those users and in which case they use our app. 
+
+This makes an excellent case for designing a mobile version for our app. But more importantly, the point I'm trying to make is that, before we start fine-tuning things on our desktop site, we should dive into making _the_ mobile version first. 
+
+Why?
+
+If the term **mobile-first design** even sounds remotely familiar to you, it should be our best friend now. Mobile first design means that you think about Web applications as mobile Web apps first and as sites in a desktop browser second. We are, in fact, adopting a desktop-first approach in developing the NightBus app, and we did a _pretty dang good_ job at it. It just happens that some of our users might appreciate a little mobility here (as discussed above), so why not give it to them? If we opt to redesign our website, doesn't it make more sense to make it look good on the phone first, then expand it to the broader screen of the computer, adding features as more space becomes available? A user-centric approach is a foolproof design method, plus it makes our job as developers easier.
+
+If you are now convinced that we should a) redesign our app, b) redesign our app starting with the mobile screen first, then it's time to get started with some questions about how we should go about this whole business.
+
+> End user goal
+
 # Research & Inspiration
 
 [Womanhood](http://www.womanhood-egyptian-kaleidoscope.com/kaleidoscope): Excellent use of color and animation. Information is presented effectively but not excessively. Smart display of navigation. _Everything about this website is beautiful_. Plus it uses a night themed color palette.
 
 # Conclusions
-
-Before we actually get our hands dirty, let's think about our approach for a moment. Right now we have a working web app that looks good on the desktop screen, but if we think about our users, _how often do they use the computer to use our app_? That's right, aside from admins, who sit in front of the desktop all day hitting buttons, our riders and drivers _seem to be on the go_ most of the time (think about Lyft/Uber users). That means we should spare some thoughts for those users and in which case they use our app. 
-
-This makes an excellent case for designing a mobile version for our app. But more importantly, the point I'm trying to make is that: before we start fine-tuning things on our desktop site, we should dive into making _the_ mobile version first. 
-
-Why?
-
-If the term **mobile-first design** even sounds remotely familiar to you, it should be our best friend now. Mobile first design means that you think about Web applications as mobile Web apps first and as sites in a desktop browser second. We are, in fact, adopting a desktop-first approach in developing the NightBus, and we did a pretty dang good job at it. It just happens that some of our users might appreciate a little mobility here (as discussed above), so why not give it to them? If we opt to redesign our website, doesn't it make more sense to make it look good on the phone first, then expand it to the broader screen of the computer, adding features as more space becomes available? A user-centric approach is a foolproof design method, plus it makes our job as developers easier.
-
-## Assumptions & Questions
-
-> End user goal
 
 # User Research
 
