@@ -147,9 +147,9 @@ This makes an excellent case for designing a mobile version for our app. But mor
 
 Why?
 
-If the term **mobile-first design** even sounds remotely familiar to you, it should be our best friend now. Mobile first design means that you think about Web applications as mobile Web apps first and as sites in a desktop browser second. We are, in fact, adopting a desktop-first approach in developing the NightBus, and we did a pretty dang good job at it. It just happens that some of our users might appreciate a little mobility here (as discussed above), so why not give it to them? If we opt to redesign our website, doesn't it make more sense to make it look good on the phone first, then expand it to the broader screen of the computer, adding features as more space becomes available? A user-centric approach is a foolproof design method!
+If the term **mobile-first design** even sounds remotely familiar to you, it should be our best friend now. Mobile first design means that you think about Web applications as mobile Web apps first and as sites in a desktop browser second. We are, in fact, adopting a desktop-first approach in developing the NightBus, and we did a pretty dang good job at it. It just happens that some of our users might appreciate a little mobility here (as discussed above), so why not give it to them? If we opt to redesign our website, doesn't it make more sense to make it look good on the phone first, then expand it to the broader screen of the computer, adding features as more space becomes available? A user-centric approach is a foolproof design method, plus it makes our job as developers easier.
 
-##Assumptions & Questions
+## Assumptions & Questions
 
 > End user goal
 
