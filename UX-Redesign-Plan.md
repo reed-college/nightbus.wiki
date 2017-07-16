@@ -143,13 +143,13 @@ _On rider page, scrolling is required to access more information_
 
 Before we actually get our hands dirty, let's think about our approach for a moment. Right now we have a working web app that looks good on the desktop screen, but if we think about our users, _how often do they use the computer to use our app_? That's right, aside from admins, who sit in front of the desktop all day hitting buttons, our riders and drivers _seem to be on the go_ most of the time (think about Lyft/Uber users). That means we should spare some thoughts for those users and in which case they use our app. 
 
-This makes an excellent case for designing a mobile version for our app. But more importantly, the point I'm trying to make is that: before we start finetuning things on our desktop site, we should dive into making _the_ mobile version first. 
+This makes an excellent case for designing a mobile version for our app. But more importantly, the point I'm trying to make is that: before we start fine-tuning things on our desktop site, we should dive into making _the_ mobile version first. 
 
 Why?
 
-If the term **mobile-first design** even sounds remotely familiar to you, it is our best friend now. 
+If the term **mobile-first design** even sounds remotely familiar to you, it should be our best friend now. Mobile first design means that you think about Web applications as mobile Web apps first and as sites in a desktop browser second. We are, in fact, adopting a desktop-first approach in developing the NightBus, and we did a pretty dang good job at it. It just happens that some of our users might appreciate a little mobility here (as discussed above), so why not give it to them? If we opt to redesign our website, doesn't it make more sense to make it look good on the phone first, then expand it to the broader screen of the computer, adding features as more space becomes available? A user-centric approach is a foolproof design method!
 
-**Go out there and do some [user research](#user-research)!** 
+##Assumptions & Questions
 
 > End user goal
 
