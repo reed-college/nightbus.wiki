@@ -129,11 +129,11 @@ _On rider page, scrolling is required to access more information_
 
 - **Information is vaguely presented**: Since bus statuses are not all obvious on Rider page, it can be confusing to first time users who don't expect to check back or refresh the page to fetch the latest update.
 
-- **Lack of interaction between pages** (e.g. A driver clicks a button to update the bus status but is not informed of the newly updated status reaches riders)
+- **Lack of interaction between pages** (e.g. A driver clicks a button to update the bus status but is not informed of _how exactly_ the newly updated status reaches riders)
 
 - **Static or dynamic?** Having a static display of instructions is great, but instructions are packed for every user case. Thankfully, we are blessed with only a few things to tell the world, but imagine we can do _so much better!_
 
-- **Biggest miss**: We are still in the dark about how our users actually interact with our app!
+- **Biggest miss: We are still in the dark about how our users actually interact with our app!**
 
 # Research & Inspiration
 
