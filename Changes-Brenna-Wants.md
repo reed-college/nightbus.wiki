@@ -1,4 +1,4 @@
-* Adding people does not work on nightbus.reed.edu right now
+* Adding people does not work on nightbus.reed.edu right now (done)
 * add a disclaimer on the rider page about the "I'm coming! Wait" button that makes it clear that the driver doesn't have to wait. (done)
 * kill the live tracking feature, and tracking in general (done)
 * change the "The NightBus is coming!" status to read "The NightBus is headed back now". (done)
